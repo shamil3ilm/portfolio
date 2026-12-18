@@ -36,11 +36,12 @@ async function call(body, origin = ORIGIN) {
 
 test('alerts work from the new domain and the old address, and nowhere else', async () => {
   const visit = { type: 'visit', ref: 'acme', page: '/' };
+  assert.equal(await call(visit, 'https://mohamedshamil.justletmeknow.app'), 204);
   assert.equal(await call(visit, 'https://mohamed3shamil.justletmeknow.app'), 204);
   assert.equal(await call(visit, 'https://mohamed3shamil.vercel.app'), 204);
   assert.equal(await call(visit, 'https://justletmeknow.app'), 403);
   assert.equal(await call(visit, 'https://evil.example'), 403);
-  assert.equal(sent.length, 2);
+  assert.equal(sent.length, 3);
 });
 
 test('a tagged link open still alerts with its tag', async () => {
@@ -48,9 +49,9 @@ test('a tagged link open still alerts with its tag', async () => {
   assert.deepEqual(sent, [['Tagged link opened: acme', 'Page /']]);
 });
 
-test('an untagged visitor on a case study alerts with the page and where they came from', async () => {
-  assert.equal(await call({ type: 'interest', page: '/case-delegated-access.html', from: 'linkedin.com' }), 204);
-  assert.deepEqual(sent, [['Untagged visitor on a key page', 'Page /case-delegated-access.html, from linkedin.com']]);
+test('an untagged visitor on a project page alerts with the page and where they came from', async () => {
+  assert.equal(await call({ type: 'interest', page: '/project-cert-ed.html', from: 'linkedin.com' }), 204);
+  assert.deepEqual(sent, [['Untagged visitor on a key page', 'Page /project-cert-ed.html, from linkedin.com']]);
 });
 
 test('the résumé and tailored résumé pages count as key pages; an unknown source reads as direct', async () => {

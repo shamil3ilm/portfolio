@@ -32,7 +32,7 @@ const PATHS = Object.freeze({
 const QUICK_START = /^ {2}<!-- profile:quick-view:start[^\n]*-->\n/m;
 const QUICK_END = /^ {2}<!-- profile:quick-view:end -->\n/m;
 
-/** variants/<slug>.json, with the same slug rule lee uses. */
+/** variants/<slug>.json: lowercase letters, digits and "-", up to 60 characters. */
 const VARIANT_FILE = /^([a-z0-9][a-z0-9-]{0,59})\.json$/;
 /** Every page this script writes carries this comment; anything else in resume/ is hand-written. */
 const GENERATED_MARKER = /^<!-- Generated from \S+ by scripts\/build-resume\.mjs\./m;
@@ -119,7 +119,7 @@ function loadVariants(schema) {
 }
 
 /**
- * Generated pages in resume/ whose variant is gone (unpublished in lee) are orphans, to be
+ * Generated pages in resume/ whose variant JSON is gone are orphans, to be
  * deleted. A file this script did not generate is never touched: it fails the build instead.
  */
 function findOrphans(variantOutputs) {

@@ -120,14 +120,13 @@ function pageValues(page) {
   if (!page.slug) {
     return {
       text: { source: page.source, pageUrl: page.url, topHref: '#top' },
-      blocks: { headExtra: '', navCurrent: ' aria-current="page"', tailoredLabel: '' },
+      blocks: { headExtra: '', tailoredLabel: '' },
     };
   }
   return {
     text: { source: page.source, pageUrl: page.url, topHref: `resume/${page.slug}.html#top` },
     blocks: {
       headExtra: '\n  <base href="../">\n  <meta name="robots" content="noindex">',
-      navCurrent: '',
       tailoredLabel: '\n          <p class="eyebrow">Tailored résumé</p>',
     },
   };

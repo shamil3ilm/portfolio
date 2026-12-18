@@ -10,44 +10,23 @@
   }
 
   const ITEMS = [
-    { group: 'Home', title: 'Top of the page', url: 'index.html#top', keys: 'start hero intro' },
-    { group: 'Home', title: 'Work at Zil Money', url: 'index.html#work', keys: 'experience job role payments' },
-    { group: 'Home', title: 'Netplex: Taxfly platform & ZATCA e-invoicing', url: 'index.html#netplex', keys: 'netplex zatca e-invoicing taxfly laravel vue inertia gcc' },
-    { group: 'Home', title: 'More problems solved, before and after', url: 'index.html#work-also', keys: 'fixes bugs positive pay statements accounting payroll imports' },
-    { group: 'Home', title: 'Projects', url: 'index.html#projects', keys: 'cert-ed masaar time athar built' },
-    { group: 'Home', title: 'How I work', url: 'index.html#about', keys: 'about education timeline principles' },
-    { group: 'Home', title: 'Contact', url: 'index.html#contact', keys: 'hire message form talk' },
+    { group: 'Navigation', title: 'Home', url: 'index.html#top', keys: 'start hero intro' },
+    { group: 'Navigation', title: 'Selected Work', url: 'index.html#work', keys: 'projects solutions cert-ed' },
+    { group: 'Navigation', title: 'About', url: 'index.html#about', keys: 'approach background' },
+    { group: 'Navigation', title: 'Contact', url: 'index.html#contact', keys: 'message form email' },
 
-    { group: 'Case studies', title: 'Delegated account access', url: 'case-delegated-access.html', keys: 'provider payroll api act as customer' },
-    { group: 'Case studies', title: 'AI observability: what every call costs', url: 'case-llm-observability.html', keys: 'llm ai dashboard cost tokens latency monitoring' },
-    { group: 'Case studies', title: 'ZATCA e-invoicing at Netplex', url: 'case-zatca-einvoicing.html', keys: 'zatca saudi e-invoicing netplex xml qr signing' },
-    { group: 'Case studies', title: 'Recurring payment safeguards', url: 'case-recurring-safeguards.html', keys: 'schedule cancel delete recipient' },
+    { group: 'Selected Work', title: 'Cert-Ed', url: 'project-cert-ed.html', keys: 'education platform operations nextjs typescript postgresql' },
 
-    { group: 'Demos', title: 'Risk Review Desk (game)', url: 'playground.html#play', keys: 'play game shift review patrol' },
-    { group: 'Demos', title: 'Approval lock', url: 'index.html#demo-lock', keys: 'approve bank details payment' },
-    { group: 'Demos', title: 'Tamper check', url: 'index.html#demo-chain', keys: 'invoice seal chain records' },
-    { group: 'Demos', title: 'Who sees what', url: 'index.html#demo-access', keys: 'roles access permissions cert-ed' },
-    { group: 'Demos', title: 'Delegated account access', url: 'playground.html#delegated-access', keys: 'provider connect key' },
-    { group: 'Demos', title: 'Recurring payment safeguards', url: 'playground.html#recurring', keys: 'schedule cancel' },
-    { group: 'Demos', title: 'AI usage and cost tracking', url: 'playground.html#ai-usage', keys: 'llm tokens cost dashboard' },
-    { group: 'Demos', title: 'E-invoice QR code', url: 'playground.html#qr', keys: 'vat saudi zatca tax' },
-    { group: 'Demos', title: 'Webhook signature check', url: 'playground.html#webhook', keys: 'hmac signed update' },
-    { group: 'Demos', title: 'Schedule and time-zone preview', url: 'playground.html#schedule', keys: 'timezone utc month' },
+    { group: 'Lab', title: 'QR code maker', url: 'playground.html#qr-maker', keys: 'wifi link contact whatsapp logo' },
+    { group: 'Lab', title: 'Lock & unlock text', url: 'playground.html#crypto', keys: 'encrypt decrypt password base64 hex sha256' },
 
-    { group: 'Tools', title: 'QR code maker', url: 'playground.html#qr-maker', keys: 'wifi link contact whatsapp logo' },
-    { group: 'Tools', title: 'Lock & unlock text', url: 'playground.html#crypto', keys: 'encrypt decrypt password base64 hex sha256' },
-    { group: 'Tools', title: 'Routing number checker', url: 'playground.html#routing', keys: 'aba bank' },
-    { group: 'Tools', title: 'Check amount in words', url: 'playground.html#words', keys: 'cheque dollars' },
-
-    { group: 'Actions', title: '60-second view', keys: 'summary recruiter quick', run: function () {
+    { group: 'Actions', title: '60-second view', keys: 'summary overview quick', run: function () {
       if (typeof window.openQuickView === 'function') window.openQuickView();
       else location.href = 'index.html?view=quick';
     } },
-    { group: 'Actions', title: 'Résumé', url: 'resume.html', keys: 'resume cv pdf download' },
     { group: 'Actions', title: 'Switch light / dark theme', keys: 'theme dark light mode', run: function () { clickFirst('.theme-toggle'); } },
     { group: 'Actions', title: 'Copy my email address', keys: 'email copy', stay: true, run: function () { return copyEmail(); } },
     { group: 'Actions', title: 'Email me', url: 'mailto:' + EMAIL, keys: 'mail contact' },
-    { group: 'Actions', title: 'Challenges and progress', keys: 'achievements trophy', run: function () { clickFirst('.ach-fab'); } },
     { group: 'Actions', title: 'LinkedIn', url: 'https://linkedin.com/in/mohamed3shamil', external: true, keys: 'profile' },
     { group: 'Actions', title: 'GitHub', url: 'https://github.com/shamil3ilm', external: true, keys: 'code repositories' },
   ];

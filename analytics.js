@@ -53,7 +53,7 @@
     write('sessionStorage', 'visit-alerted', fresh);
     alertOwner({ type: 'visit', ref: fresh, page: location.pathname });
   }
-  const KEY_PAGE = /^\/(case-[a-z0-9-]+|resume|resume\/[a-z0-9-]+)\.html$/;
+  const KEY_PAGE = /^\/(project-[a-z0-9-]+|case-[a-z0-9-]+|resume|resume\/[a-z0-9-]+)\.html$/;
   if (!ref && !isOwner && KEY_PAGE.test(location.pathname) && !read('sessionStorage', 'interest-alerted')) {
     write('sessionStorage', 'interest-alerted', '1');
     alertOwner({ type: 'interest', page: location.pathname, from: from });

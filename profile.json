@@ -1,11 +1,12 @@
+
 {
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.2.1/schema.json",
   "basics": {
     "name": "Mohamed Shamil Abdul Salam",
-    "label": "Software Engineer | Secure Financial Systems | Payments & E-Invoicing",
+    "label": "Business & Technology Solutions",
     "email": "mhmdshamil03@gmail.com",
-    "url": "https://mohamed3shamil.vercel.app/",
-    "summary": "Software engineer building secure payment, accounting, and e-invoicing systems in Laravel, PHP, and MySQL, specializing in the controls around money movement: approval workflows, authorization, audit trails, and fraud prevention. Built ZATCA e-invoicing for Taxfly, a cloud ERP for billing, accounting, and POS, through to handover, and an independent compliance engine that passes ZATCA’s SDK validator.",
+    "url": "https://mohamedshamil.justletmeknow.app/",
+    "summary": "I work across business, processes and technology: understanding problems, identifying what can be improved, and turning practical ideas into working solutions.",
     "profiles": [
       {
         "network": "LinkedIn",
@@ -21,19 +22,22 @@
   },
   "work": [
     {
+      "name": "Capital Catering",
+      "location": "ADNEC Centre, Abu Dhabi, UAE",
+      "position": "Administrator",
+      "startDate": "2026-11",
+      "highlights": [
+        "Supporting administrative coordination within culinary operations."
+      ]
+    },
+    {
       "name": "Zil Money",
       "location": "Kerala, India",
       "position": "Software Engineer",
       "startDate": "2025-12",
+      "endDate": "2026-11",
       "highlights": [
-        "Designed and built a middleware-based service-provider access layer that lets payroll and bookkeeping providers act in customer accounts without sharing API keys, covering 450 existing REST endpoints, 7 payment services, and 38 webhook event types without per-endpoint changes.",
-        "Made provider access fail closed: every call is audited (refused if the audit write fails), refusals return a uniform 403 so customers can’t be enumerated, and payments assigned to the customer’s own approvers stay out of providers’ reach.",
-        "Prevented post-approval changes to payee bank details: fingerprinted the destination at creation, re-validated 3 bank fields at release, locked 3 payee/bank edit paths while payments were pending, and returned clear refusal reasons across 4 approval entry points.",
-        "Fixed recurring payments running against deleted payees or bank accounts across 5 payment types and 4 deletion paths, using model observers with bulk deletes routed through the same per-record path, and fixed a bulk-cancel bug that cleared queued payments for only the last of the selected schedules.",
-        "Maintained Positive Pay file generation for 17 banks across CSV, XLSX, and TXT formats, and fixed a server vs. US Eastern time zone mismatch that silently skipped runs scheduled after 8 PM.",
-        "Traced backend controls for identity verification, access control, payment validation, and account closure to their implementation in code and database records for the SOC 1 audit, and wrote read-only SQL queries that produced the auditors’ populations and samples.",
-        "Built check-import and printing flows: split merged payroll PDFs into per-check documents, creating checks only after user confirmation, and built the import for a custom SAP check-export format with background printing and a two-up legal check layout.",
-        "Built per-call cost, token, and latency tracking for 16 AI features across 18 call sites, with a dashboard breaking down usage, spend, and failures by feature, model, and provider account."
+        "Worked on software development, workflow analysis, and technical problem-solving across web-based business systems."
       ]
     },
     {
@@ -43,20 +47,7 @@
       "startDate": "2025-06",
       "endDate": "2025-11",
       "highlights": [
-        "Independently built ZATCA e-invoicing for Taxfly, a cloud ERP for billing, accounting, and POS, through to handover: XML generation, signing, hashing, TLV QR codes, and certificate creation. Investigated compliance failures.",
-        "Built parts of Taxfly’s accounting module, including general ledger and trial balance reports and related accounting features.",
-        "Documented an existing Laravel and MySQL business platform end to end, from routes, controllers, models, and Blade views to roles and data, to scope its modular redesign for customers in Qatar, Saudi Arabia, and the UAE.",
-        "Developed parts of the platform redesign using Laravel, PHP, PostgreSQL, Inertia, Vue, and TypeScript, turning clients’ requirements into modular application workflows."
-      ]
-    },
-    {
-      "name": "Inker Robotics",
-      "location": "Thrissur, India",
-      "position": "Web Developer Intern",
-      "startDate": "2024-06",
-      "endDate": "2024-07",
-      "highlights": [
-        "Supported web development, testing, and documentation, and assisted technical training sessions and assessments."
+        "Contributed to Laravel, PHP, Vue, and TypeScript web application development and business workflow documentation."
       ]
     },
     {
@@ -66,71 +57,76 @@
       "startDate": "2024-01",
       "endDate": "2025-05",
       "highlights": [
-        "Promoted from Operations Manager to Executive Manager in October 2024. Managed documentation, digital assets, and financial records, calculated working hours and prepared salary and fee amounts, and produced receipts, letterheads, and other business materials.",
-        "Later built the academy’s live education platform (see Projects)."
+        "Managed business operations, documentation, schedules, and financial records while coordinating digital workflow improvements.",
+        "Contributed digital tools supporting the academy's education platform."
+      ]
+    },
+    {
+      "name": "Inker Robotics",
+      "location": "Thrissur, India",
+      "position": "Web Developer Intern",
+      "startDate": "2024-06",
+      "endDate": "2024-07",
+      "highlights": [
+        "Supported web development, testing, documentation, and technical training sessions."
       ]
     }
   ],
   "projects": [
     {
-      "name": "Cert-Ed Academia",
-      "description": "Education Management Platform",
+      "name": "Cert-Ed",
+      "description": "Education Platform Tools & Operations",
       "url": "https://www.certedacademia.com",
-      "keywords": ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+      "keywords": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL"
+      ],
       "highlights": [
-        "Developed a live 5-role education platform covering classes, assignments, grading, per-session attendance, hours-based billing, receipts, payslips, messaging, and scheduling.",
-        "Enforced access through 18 application-level capabilities and 80+ PostgreSQL row-level security policies, verified by unit, end-to-end, and per-role database tests in CI."
-      ]
-    },
-    {
-      "name": "Masaar",
-      "description": "ZATCA E-Invoicing System",
-      "keywords": ["Laravel", "PHP", "MySQL"],
-      "highlights": [
-        "Building e-invoicing compliance for Saudi Arabia (ZATCA Phase 2) and the UAE (Peppol PINT AE): UBL invoice XML, cryptographic signing, hash chaining, TLV QR codes and PDF/A-3b output. Invoices pass ZATCA’s official SDK validator (26 checks) and the PINT AE rules in CI, and the platform has completed ZATCA’s sandbox onboarding, with all 6 compliance documents accepted."
-      ]
-    },
-    {
-      "name": "Athar",
-      "description": "Application Security Runtime",
-      "keywords": ["Rust", "Laravel", "PHP", "SQLite"],
-      "highlights": [
-        "Prototyping a security runtime with a Rust service and PHP/Laravel adapter that links payment events into lifecycles, records decision reasoning, and maintains a hash-chained, signed audit log."
-      ]
-    },
-    {
-      "name": "Time",
-      "description": "Workplace Time & Attendance Tool",
-      "keywords": ["TypeScript", "SQLite", "REST APIs"],
-      "highlights": [
-        "Built a work-hours tracker used daily by 10+ colleagues and evolved it into a serverless multi-user service with hourly data synchronization."
+        "Contributed digital tools and operational workflow improvements supporting classes, attendance, scheduling, and billing.",
+        "Implemented role-scoped access controls across application capabilities and PostgreSQL row-level security policies."
       ]
     }
   ],
   "skills": [
     {
-      "name": "Languages",
-      "keywords": ["PHP", "TypeScript", "SQL", "Python", "Rust"]
+      "name": "Software Development",
+      "keywords": [
+        "PHP",
+        "Laravel",
+        "TypeScript",
+        "Next.js",
+        "Vue",
+        "REST APIs"
+      ]
     },
     {
-      "name": "Domain",
-      "keywords": ["ZATCA E-Invoicing", "Accounting Systems", "Payments", "Bank Integrations", "Audit Trails"]
+      "name": "Systems & Data",
+      "keywords": [
+        "MySQL",
+        "PostgreSQL",
+        "SQLite",
+        "Access Control",
+        "Workflow Analysis"
+      ]
     },
     {
-      "name": "Backend",
-      "keywords": ["Laravel", "REST APIs", "Webhooks", "Queues", "Middleware", "Events and Observers"]
+      "name": "Business & Process Understanding",
+      "keywords": [
+        "Requirements Analysis",
+        "Process Improvement",
+        "Operations Coordination",
+        "Documentation"
+      ]
     },
     {
-      "name": "Databases",
-      "keywords": ["MySQL", "PostgreSQL (incl. RLS)", "SQLite"]
-    },
-    {
-      "name": "Frontend",
-      "keywords": ["Vue", "Inertia", "Next.js"]
-    },
-    {
-      "name": "Testing and Tools",
-      "keywords": ["PHPUnit", "Vitest", "CI test pipelines"]
+      "name": "Tools & Technologies",
+      "keywords": [
+        "Git",
+        "PHPUnit",
+        "Vitest",
+        "CI Pipelines"
+      ]
     }
   ],
   "education": [
@@ -143,74 +139,62 @@
     }
   ],
   "meta": {
-    "canonical": "https://mohamed3shamil.vercel.app/profile.json",
-    "version": "v1.0.0",
-    "lastModified": "2026-10-02T00:00:00",
+    "canonical": "https://mohamedshamil.justletmeknow.app/profile.json",
+    "version": "v2.0.1",
+    "lastModified": "2026-12-18T00:00:00",
     "x-portfolio": {
       "schemaVersion": 1,
       "displayName": "Mohamed Shamil",
       "order": {
-        "work": ["Zil Money", "Netplex Solutions", "Cert-Ed Academia", "Inker Robotics"],
-        "projects": ["Cert-Ed Academia", "Masaar", "Athar", "Time"],
-        "skills": ["Domain", "Languages", "Backend", "Databases", "Frontend", "Testing and Tools"],
-        "education": ["Adi Shankara Institute of Engineering and Technology"]
+        "work": [
+          "Capital Catering",
+          "Zil Money",
+          "Netplex Solutions",
+          "Cert-Ed Academia",
+          "Inker Robotics"
+        ],
+        "projects": [
+          "Cert-Ed"
+        ],
+        "skills": [
+          "Software Development",
+          "Systems & Data",
+          "Business & Process Understanding",
+          "Tools & Technologies"
+        ],
+        "education": [
+          "Adi Shankara Institute of Engineering and Technology"
+        ]
       },
-      "caseStudies": [
-        {
-          "id": "delegated-access",
-          "title": "Controlled access to other people's money, without handing over the keys",
-          "url": "https://mohamed3shamil.vercel.app/case-delegated-access.html",
-          "work": "Zil Money",
-          "highlight": 0
-        },
-        {
-          "id": "recurring-safeguards",
-          "title": "Making scheduled payments stop when they should",
-          "url": "https://mohamed3shamil.vercel.app/case-recurring-safeguards.html",
-          "work": "Zil Money",
-          "highlight": 3
-        },
-        {
-          "id": "llm-observability",
-          "title": "Seeing what every AI call costs, and when it fails",
-          "url": "https://mohamed3shamil.vercel.app/case-llm-observability.html",
-          "work": "Zil Money",
-          "highlight": 7
-        },
-        {
-          "id": "zatca-einvoicing",
-          "title": "Saudi e-invoicing on an existing business platform",
-          "url": "https://mohamed3shamil.vercel.app/case-zatca-einvoicing.html",
-          "work": "Netplex Solutions",
-          "highlight": 0
-        }
-      ],
+      "caseStudies": [],
       "quickView": {
-        "role": "Software Engineer · Secure Financial Systems · Compliance",
-        "line": "I build secure systems for financial workflows, where a mistake costs money or trust: who can act on an account, payments that must go where they were approved, and compliance. Laravel and TypeScript, with tests and logs to prove it works.",
+        "role": "Business & Technology Solutions",
+        "line": "I work across business, processes and technology: understanding problems, identifying what can be improved, and turning practical ideas into working solutions.",
         "results": [
           {
-            "lead": "Delegated access for service providers.",
-            "text": "Providers work through the existing payment APIs with single-use keys, every call audited and every refusal identical.",
-            "link": { "label": "Case study", "href": "case-delegated-access.html" }
+            "lead": "I make complex work work better.",
+            "text": "Understand the problem, rethink the approach, and build or improve only what is necessary.",
+            "link": {
+              "label": "About",
+              "href": "index.html#about",
+              "closesDialog": true
+            }
           },
           {
-            "lead": "Approved means unchanged.",
-            "text": "Bank details are locked in at submission and re-checked before money moves.",
-            "link": { "label": "Demo", "href": "index.html#demo-lock", "closesDialog": true }
-          },
-          {
-            "lead": "ZATCA e-invoicing at Netplex.",
-            "text": "XML generation, signing, hashing, QR codes and compliance-error investigation, developed up to handover.",
-            "link": { "label": "Details", "href": "index.html#netplex", "closesDialog": true }
-          },
-          {
-            "lead": "Cert-Ed, a live education platform I built.",
-            "text": "18 app-level capabilities and 80+ database security policies, all tested in CI.",
-            "link": { "label": "Visit ↗", "href": "https://www.certedacademia.com" }
+            "lead": "Cert-Ed.",
+            "text": "Digital tools and operational improvements supporting an education platform.",
+            "link": {
+              "label": "Details",
+              "href": "project-cert-ed.html"
+            }
           }
         ],
-        "skills": ["PHP · Laravel", "TypeScript · Next.js", "MySQL · PostgreSQL", "Queues · webhooks", "Authorization · audit trails"]
+        "skills": [
+          "Software Development",
+          "Systems & Data",
+          "Business & Process Understanding",
+          "Tools & Technologies"
+        ]
       }
     }
   }

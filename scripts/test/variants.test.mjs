@@ -59,12 +59,12 @@ test('the synthetic variant is valid under the same schema', () => {
 test('page values: the main page keeps its markup, a variant page gets base, noindex and a label', () => {
   const template = read('scripts/resume.template.html');
   const main = JSON.parse(read('profile.json'));
-  assert.equal(mainPage(main).url, 'https://mohamed3shamil.vercel.app/resume.html');
+  assert.equal(mainPage(main).url, 'https://mohamedshamil.justletmeknow.app/resume.html');
   assert.equal(fillTemplate(template, resumeValues(main), 'resume'), read('resume.html'));
 
   const doc = variantDoc('backend-gcc');
   const html = fillTemplate(template, resumeValues(doc, variantPage(doc, 'backend-gcc')), 'resume');
-  const url = 'https://mohamed3shamil.vercel.app/resume/backend-gcc.html';
+  const url = 'https://mohamedshamil.justletmeknow.app/resume/backend-gcc.html';
   assert.ok(html.includes(`<link rel="canonical" href="${url}">`));
   assert.ok(html.includes(`<meta property="og:url" content="${url}">`));
   assert.ok(html.includes('<base href="../">'));

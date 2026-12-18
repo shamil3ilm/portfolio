@@ -18,10 +18,10 @@
    The template body must take exactly two variables: {{1}} = what happened, {{2}} = details. */
 
 // The old vercel.app address redirects to the new domain; both stay allowed so shared links keep alerting.
-const SITE_ORIGINS = ['https://mohamed3shamil.justletmeknow.app', 'https://mohamed3shamil.vercel.app'];
+const SITE_ORIGINS = ['https://mohamedshamil.justletmeknow.app', 'https://mohamed3shamil.justletmeknow.app', 'https://mohamed3shamil.vercel.app'];
 const TAG = /^[a-z0-9][a-z0-9-]{0,39}$/;
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const KEY_PAGE = /^\/(case-[a-z0-9-]+|resume|resume\/[a-z0-9-]+)\.html$/;
+const KEY_PAGE = /^\/(project-[a-z0-9-]+|case-[a-z0-9-]+|resume|resume\/[a-z0-9-]+)\.html$/;
 const HOST = /^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+$/;
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 5;

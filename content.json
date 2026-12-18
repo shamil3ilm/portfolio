@@ -1,0 +1,84 @@
+{
+  "profile": {
+    "name": "Mohamed Shamil",
+    "descriptor": "Business & Technology Solutions",
+    "headline": "I make complex work work better.",
+    "introduction": "I work across business, processes and technology: understanding problems, identifying what can be improved, and turning practical ideas into working solutions.",
+    "supportingStatement": "Whether that means rethinking a workflow, improving an existing system or developing something new, I focus on solving the right problem.",
+    "primaryCta": {
+      "label": "Explore selected work",
+      "href": "#work"
+    },
+    "secondaryCta": {
+      "label": "Get in touch",
+      "href": "#contact"
+    }
+  },
+  "philosophy": "Understand the problem. Rethink the approach. Make it work better.",
+  "projects": [
+    {
+      "id": "cert-ed",
+      "title": "Cert-Ed",
+      "description": "Digital tools and operational improvements supporting an education platform.",
+      "status": "completed",
+      "featured": true,
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "detailUrl": "project-cert-ed.html",
+      "repositoryUrl": "",
+      "demoUrl": "https://www.certedacademia.com",
+      "image": "",
+      "order": 1
+    }
+  ],
+  "about": {
+    "paragraphs": [
+      "I enjoy figuring out how things work, spotting what can be improved, and turning ideas into practical solutions.",
+      "My experience covers software development, technical problem-solving and business operations, so I can look at a problem from both the process side and the technical side.",
+      "I focus on understanding the actual need, choosing a practical approach and building or improving only what is necessary."
+    ],
+    "steps": [
+      {
+        "number": "01",
+        "title": "Understand first",
+        "description": "Look at how the workflow and data actually behave before proposing changes."
+      },
+      {
+        "number": "02",
+        "title": "Simplify early",
+        "description": "Check what can be removed or solved with existing tools before writing new code."
+      },
+      {
+        "number": "03",
+        "title": "Build what fits",
+        "description": "Focus on clear, maintainable solutions suited to the actual scale of the problem."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Software Development",
+      "items": ["PHP", "Laravel", "TypeScript", "Next.js", "Vue", "REST APIs"]
+    },
+    {
+      "category": "Systems & Data",
+      "items": ["MySQL", "PostgreSQL", "SQLite", "Access Control", "Workflow Analysis"]
+    },
+    {
+      "category": "Business & Process Understanding",
+      "items": ["Requirements Analysis", "Process Improvement", "Operations Coordination", "Documentation"]
+    },
+    {
+      "category": "Tools & Technologies",
+      "items": ["Git", "PHPUnit", "Vitest", "CI Pipelines"]
+    }
+  ],
+  "contact": {
+    "email": "mhmdshamil03@gmail.com",
+    "linkedin": "https://linkedin.com/in/mohamed3shamil",
+    "github": "https://github.com/shamil3ilm"
+  }
+}

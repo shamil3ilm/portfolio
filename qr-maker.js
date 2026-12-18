@@ -16,7 +16,7 @@
 
   const TYPES = {
     link: {
-      fields: [{ name: 'url', label: 'Website link', placeholder: 'example.com/menu', value: 'mohamed3shamil.vercel.app' }],
+      fields: [{ name: 'url', label: 'Website link', placeholder: 'example.com/menu', value: 'mohamedshamil.justletmeknow.app' }],
       encode: function (v) {
         const url = v.url.trim();
         if (!url) return '';

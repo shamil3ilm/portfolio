@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohamed3shamil.vercel.app/sitemap.xml
+Sitemap: https://mohamedshamil.justletmeknow.app/sitemap.xml

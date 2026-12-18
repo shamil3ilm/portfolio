@@ -1,6 +1,6 @@
 # Regenerates resume.html and the 60-second view in index.html from profile.json, and
 # the tailored résumé pages resume/<slug>.html from variants/*.json (deleting pages whose
-# variant was removed), and commits them back when they changed. lee commits only the
+# variant was removed), and commits them back when they changed. External syncs commit only the
 # JSON files through the GitHub API, so without this the committed pages lag behind until
 # a local build.
 #

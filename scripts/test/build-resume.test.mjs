@@ -47,9 +47,19 @@ test('schema rejects bad edits', () => {
 });
 
 test('cross-reference checks', () => {
+  const withStudy = (fn) => mutated((p) => {
+    p.meta['x-portfolio'].caseStudies = [{
+      id: 'sample-study',
+      title: 'Sample',
+      url: 'https://mohamedshamil.justletmeknow.app/project-cert-ed.html',
+      work: p.work[0].name,
+      highlight: 0,
+    }];
+    fn(p);
+  });
   assert.match(mutated((p) => p.meta['x-portfolio'].order.work.push('Nobody Inc')).join('\n'), /matches no item in work/);
-  assert.match(mutated((p) => (p.meta['x-portfolio'].caseStudies[0].highlight = 99)).join('\n'), /out of range/);
-  assert.match(mutated((p) => (p.meta['x-portfolio'].caseStudies[0].work = 'Nobody Inc')).join('\n'), /matches no work item/);
+  assert.match(withStudy((p) => (p.meta['x-portfolio'].caseStudies[0].highlight = 99)).join('\n'), /out of range/);
+  assert.match(withStudy((p) => (p.meta['x-portfolio'].caseStudies[0].work = 'Nobody Inc')).join('\n'), /matches no work item/);
   assert.match(mutated((p) => (p.work[1].endDate = '2024-01')).join('\n'), /is before startDate/);
   assert.match(mutated((p) => (p.work[1].name = p.work[0].name)).join('\n'), /used twice/);
   assert.match(mutated((p) => p.basics.profiles.splice(1, 1)).join('\n'), /"GitHub" profile is required/);
@@ -57,10 +67,15 @@ test('cross-reference checks', () => {
 
 test('display order: listed keys first, then the rest in file order', () => {
   const profile = fresh();
-  profile.meta['x-portfolio'].order.projects = ['Time', 'Masaar'];
-  assert.deepEqual(ordered(profile, 'projects').map((p) => p.name), ['Time', 'Masaar', 'Cert-Ed Academia', 'Athar']);
+  profile.meta['x-portfolio'].order.skills = ['Tools & Technologies', 'Systems & Data'];
+  assert.deepEqual(ordered(profile, 'skills').map((s) => s.name), [
+    'Tools & Technologies',
+    'Systems & Data',
+    'Software Development',
+    'Business & Process Understanding',
+  ]);
   delete profile.meta['x-portfolio'].order.skills;
-  assert.equal(ordered(profile, 'skills')[0].name, 'Languages');
+  assert.equal(ordered(profile, 'skills')[0].name, 'Software Development');
 });
 
 test('formatting helpers', () => {
@@ -69,7 +84,7 @@ test('formatting helpers', () => {
   assert.equal(formatDate('2021'), '2021');
   assert.equal(formatRange('2025-12'), 'Dec 2025 – Present');
   assert.equal(formatRange('2021', '2025'), '2021 – 2025');
-  assert.equal(displayHost('https://mohamed3shamil.vercel.app/'), 'mohamed3shamil.vercel.app');
+  assert.equal(displayHost('https://mohamedshamil.justletmeknow.app/'), 'mohamedshamil.justletmeknow.app');
   assert.equal(escapeHtml('<a href="x">&</a>'), '&lt;a href=&quot;x&quot;&gt;&amp;&lt;/a&gt;');
 });
 
@@ -99,11 +114,11 @@ test('optional fields render sensibly', () => {
   delete profile.meta['x-portfolio'].quickView.results[0].link;
   assert.deepEqual(checkProfile(profile, schema), []);
   const r = resumeValues(profile).blocks;
-  assert.ok(r.work.includes('<p class="resume-org">Zil Money</p>'));
-  assert.ok(r.projects.includes('<strong>Cert-Ed Academia</strong>'));
+  assert.ok(r.work.includes('<p class="resume-org">Capital Catering</p>'));
+  assert.ok(r.projects.includes('<strong>Cert-Ed</strong>'));
   assert.ok(r.education.includes('2021 – Present'));
   assert.ok(quickViewValues(profile).blocks.results.includes(
-    '<li><strong>Delegated access for service providers.</strong> Providers work through the existing payment APIs with single-use keys, every call audited and every refusal identical.</li>',
+    '<li><strong>I make complex work work better.</strong> Understand the problem, rethink the approach, and build or improve only what is necessary.</li>',
   ));
 });
 
