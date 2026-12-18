@@ -1,4 +1,3 @@
-
 {
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.2.1/schema.json",
   "basics": {
@@ -63,7 +62,7 @@
     },
     {
       "name": "Inker Robotics",
-      "location": "Thrissur, India",
+      "location": "Kerala, India",
       "position": "Web Developer Intern",
       "startDate": "2024-06",
       "endDate": "2024-07",

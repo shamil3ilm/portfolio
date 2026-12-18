@@ -6,7 +6,7 @@ Built with HTML, CSS, and JavaScript with zero npm dependencies. Pages are commi
 
 ## Structure
 
-- `index.html`: main portfolio (`Home`, `Selected Work`, `About`, `Contact`) and `?view=quick` summary dialog
+- `index.html`: main portfolio (`Home`, `Projects`, `About`, `Contact`) and `?view=quick` summary dialog
 - `project-cert-ed.html`: Cert-Ed project detail page
 - `playground.html`: Lab page with browser tools (`qr-maker.js`, `crypto-tool.js`)
 - `404.html`: fallback page for unknown routes

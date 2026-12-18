@@ -4,10 +4,8 @@
     "descriptor": "Business & Technology Solutions",
     "headline": "I make complex work work better.",
     "introduction": "I work across business, processes and technology: understanding problems, identifying what can be improved, and turning practical ideas into working solutions.",
-    "supportingStatement": "Whether that means rethinking a workflow, improving an existing system or developing something new, I focus on solving the right problem.",
     "primaryCta": {
-      "label": "Explore selected work",
-      "href": "#work"
+      "href": "#projects"
     },
     "secondaryCta": {
       "label": "Get in touch",
@@ -35,45 +33,76 @@
     }
   ],
   "about": {
-    "paragraphs": [
-      "I enjoy figuring out how things work, spotting what can be improved, and turning ideas into practical solutions.",
-      "My experience covers software development, technical problem-solving and business operations, so I can look at a problem from both the process side and the technical side.",
-      "I focus on understanding the actual need, choosing a practical approach and building or improving only what is necessary."
-    ],
-    "steps": [
+    "summary": "I have a background in software development and business operations. I enjoy understanding problems, improving processes and building practical solutions.",
+    "experience": [
       {
-        "number": "01",
-        "title": "Understand first",
-        "description": "Look at how the workflow and data actually behave before proposing changes."
+        "role": "Administrator",
+        "organization": "Capital Catering",
+        "location": "Abu Dhabi, UAE"
       },
       {
-        "number": "02",
-        "title": "Simplify early",
-        "description": "Check what can be removed or solved with existing tools before writing new code."
+        "role": "Software Engineer",
+        "organization": "Zil Money",
+        "location": "Kerala, India"
       },
       {
-        "number": "03",
-        "title": "Build what fits",
-        "description": "Focus on clear, maintainable solutions suited to the actual scale of the problem."
+        "role": "PHP Laravel Intern",
+        "organization": "Netplex Solutions",
+        "location": "Dubai, UAE"
+      },
+      {
+        "period": "Jan 2024 – May 2025",
+        "role": "Operations & Executive Manager",
+        "organization": "Cert-Ed Academia",
+        "location": "Kerala, India"
+      },
+      {
+        "period": "Jun 2024 – Jul 2024",
+        "role": "Web Developer Intern",
+        "organization": "Inker Robotics",
+        "location": "Kerala, India"
       }
     ]
   },
   "skills": [
     {
       "category": "Software Development",
-      "items": ["PHP", "Laravel", "TypeScript", "Next.js", "Vue", "REST APIs"]
+      "items": [
+        "PHP",
+        "Laravel",
+        "TypeScript",
+        "Next.js",
+        "Vue",
+        "REST APIs"
+      ]
     },
     {
       "category": "Systems & Data",
-      "items": ["MySQL", "PostgreSQL", "SQLite", "Access Control", "Workflow Analysis"]
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "SQLite",
+        "Access Control",
+        "Workflow Analysis"
+      ]
     },
     {
       "category": "Business & Process Understanding",
-      "items": ["Requirements Analysis", "Process Improvement", "Operations Coordination", "Documentation"]
+      "items": [
+        "Requirements Analysis",
+        "Process Improvement",
+        "Operations Coordination",
+        "Documentation"
+      ]
     },
     {
       "category": "Tools & Technologies",
-      "items": ["Git", "PHPUnit", "Vitest", "CI Pipelines"]
+      "items": [
+        "Git",
+        "PHPUnit",
+        "Vitest",
+        "CI Pipelines"
+      ]
     }
   ],
   "contact": {
