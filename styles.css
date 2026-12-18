@@ -6624,6 +6624,12 @@ h3 {
   color: #fafaf7;
 }
 
+.egg .egg-domain a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .egg-actions {
   display: flex;
   gap: 10px;
