@@ -6195,7 +6195,7 @@ h3 {
 }
 
 .hero h1 .hero-tagline {
-  text-wrap: balance;
+  display: block;
 }
 
 .hero .lead {
